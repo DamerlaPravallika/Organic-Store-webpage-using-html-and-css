@@ -1,0 +1,73 @@
+*{
+    margin:0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.navbar{
+    background-color: rgb(185, 62, 166);
+}
+.navbar-brand{
+    width:10%
+}
+.nav-item .nav-link{
+    color:rgb(244, 245, 248);
+}
+.fa-bars{
+    color: rgb(255, 255, 255);
+}
+#home{
+    background-image:url("https://png.pngtree.com/background/20230413/original/pngtree-food-fruit-illustration-majority-picture-image_2422538.jpg");
+    width:100vw;
+    height:70vh;
+    background-position: center;
+    background-size: cover;
+    
+}
+.organic{
+    color:rgb(6, 102, 64);
+    font-weight: bold;
+    text-shadow: 2px 3px 4px white;
+}
+#about h1{
+    color: blueviolet;
+}
+#about p{
+    color:chocolate;
+    line-height: 30px;
+}
+.d-block{
+    aspect-ratio: 4/2;
+}
+
+.fruit{
+    width: 50%;
+    aspect-ratio: 4/3;
+}
+
+.input-group-text{
+        background-color: rgb(185, 62, 166) !important;
+    color: white !important;
+    border-radius: 15px;
+    border: none !important;
+}
+
+#footer{
+    background-color: rgb(185, 62, 166);
+    padding: 5%;
+    width: 100%;
+    /* color: white; */
+}
+
+.links h5,p{
+    color: white;
+}
+
+.links h5{
+    text-decoration: 2px solid rgb(19, 144, 42) underline;
+}
+
+.last .fa-brands{
+    color: white;
+    font-size: 30px;
+    margin-right: 1%;
+}
